@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daily Meditation Timer</title>
+<title>daily meditation timer</title>
 <meta name="apple-itunes-app" content="app-id=6800074397">
-<meta name="description" content="A simple meditation timer built around a daily goal you can meet all at once or in pieces.">
+<meta name="description" content="A daily meditation timer for iPhone, built around a daily goal you can meet all at once or in pieces.">
+<link rel="icon" type="image/png" href="/img/enso.png">
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; background: #120F0C; color: rgba(242,240,235,.9); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
@@ -16,7 +17,11 @@
   h2 { font-size: 19px; font-weight: 500; margin: 32px 0 8px; color: #C9A26B; }
   p { margin: 0 0 14px; }
   a { color: #C9A26B; }
-  h1.home { font-size: 34px; margin: 0 0 20px; }
+  h1.home { font-size: 34px; margin: 0 0 4px; }
+  .enso { display: block; width: 132px; height: auto; margin: 0 0 22px -8px; }
+  .tag { color: rgba(242,240,235,.6); margin: 0 0 24px; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 34px -20px 34px; padding: 0 20px 10px; -webkit-overflow-scrolling: touch; }
+  .shots img { flex: 0 0 auto; width: 220px; height: auto; border-radius: 22px; border: 1px solid rgba(242,240,235,.14); scroll-snap-align: center; }
   .store { margin: 26px 0 30px; }
   .store a { display: inline-block; line-height: 0; }
   .store img { height: 54px; width: auto; }
@@ -27,13 +32,24 @@
 </head>
 <body>
 <main>
-  <h1 class="home">Daily Meditation Timer</h1>
+  <img class="enso" src="/img/enso.png" width="440" height="425" alt="">
+  <h1 class="home">daily meditation timer</h1>
+  <p class="tag">a daily meditation timer for iPhone</p>
 
   <p>A simple meditation timer built around a daily goal you can meet all at once or in pieces. Set a time, choose your bells, and tap Start.</p>
 
   <p>This timer is free forever. No ads, accounts, or data collected.</p>
 
   <p class="store"><a href="https://apps.apple.com/us/app/daily-meditation-timer/id6800074397"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store"></a></p>
+
+  <div class="shots" aria-label="Screenshots of the app">
+    <img src="/img/screen-1.jpg" width="660" height="1434" loading="lazy" alt="The main screen, with the timer set to a custom time">
+    <img src="/img/screen-2.jpg" width="660" height="1434" loading="lazy" alt="A session in progress">
+    <img src="/img/screen-3.jpg" width="660" height="1434" loading="lazy" alt="Meet your goal all at once or in pieces">
+    <img src="/img/screen-4.jpg" width="660" height="1434" loading="lazy" alt="The streak calendar">
+    <img src="/img/screen-5.jpg" width="660" height="1434" loading="lazy" alt="Home Screen and Lock Screen widgets">
+    <img src="/img/screen-6.jpg" width="660" height="1434" loading="lazy" alt="The daily reminder">
+  </div>
 
   <p>There are no guided meditations in this app. If you use them from another source, including another app on your phone, start the timer alongside. Both play together, and the session counts toward your goal.</p>
 
